@@ -1,0 +1,32 @@
+{
+  "name": "fileview",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A terminal file browser TUI: file tree, preview, built-in editor, shell command, search",
+  "type": "module",
+  "bin": {
+    "fileview": "./dist/cli.js"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "tsx src/cli.tsx",
+    "start": "node dist/cli.js",
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "ansi-escapes": "^7.0.0",
+    "cli-highlight": "^2.1.11",
+    "ink": "^7.0.4",
+    "react": "^19.2.0",
+    "string-width": "^7.2.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.2.0",
+    "tsx": "^4.22.0",
+    "typescript": "^5.6.0"
+  }
+}
